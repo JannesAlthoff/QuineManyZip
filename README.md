@@ -1,4 +1,4 @@
-# Both files are Quines
+# The Zip file is a quine
 loop.zip -> loop.7z -> loop.rar -> loop.zip.gz -> loop.zip
 
 It uses a different Compression algo for each file.
